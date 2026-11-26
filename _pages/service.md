@@ -8,12 +8,16 @@ markdown: true
 
 ## Conference Organization
 
+* [MUTATION 27](https://conf.researchr.org/home/icst-2027/mutation-2027) - (Organizing Committee)
 * [HITLAML 2023](https://hitlaml.uni.lu/) - (Publicity Chair)
 
 
 
 ## Conference Program Committee Member
 
+* [NLBSE 2027](https://conf.researchr.org/home/icse-2027/nlbse-2027) - (PC)
+* [MSR 2027](https://2027.msrconf.org/track/msr-2027-mining-challenge) - (PC)
+* [MSR 2027](https://2027.msrconf.org/track/msr-2027-junior-pc) - (Junior PC)
 * [MSR 2026](https://2026.msrconf.org/track/msr-2026-mining-challenge) - (PC)
 * [MSR 2026](https://2026.msrconf.org/track/msr-2026-junior-pc) - (Junior PC)
 * [MSR 2025](https://2025.msrconf.org/) - (Junior PC)
